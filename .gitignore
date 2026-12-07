@@ -1,0 +1,9 @@
+# Dados brutos da CVM (baixar pelo link em dados/LEIAME.md)
+*.csv
+*.zip
+
+# Arquivos temporários
+~$*
+*.tmp
+.DS_Store
+Thumbs.db
