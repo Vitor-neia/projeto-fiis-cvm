@@ -73,6 +73,7 @@ Portal de Dados Abertos da CVM          PostgreSQL                              
 ## Limitações
 
 - **O DY da CVM é calculado sobre o valor patrimonial da cota, não sobre o preço de mercado.** Quem compra a cota na bolsa acima do valor patrimonial recebe um DY menor do que o mostrado.
+- **Parte dos fundos não preenche o DY no informe da CVM.** 85 dos 377 fundos (23%) informam DY = 0 em todos os meses, mesmo pagando rendimentos (ex.: vários fundos de CRI). Isso puxa para baixo as medianas por segmento, principalmente em Residencial e Multicategoria. A análise de alertas e destaques não é afetada, porque esses fundos não entram em nenhum dos dois grupos.
 - **O retorno total é aproximado** (dividendos somados + variação da cota patrimonial), sem reinvestimento nem preço de mercado.
 - **Só 9 meses de dados** (jan–set/2026): as conclusões valem para esse período.
 - **Os critérios de perfil são escolhas do autor.** Outros cortes mudariam a quantidade de fundos em cada grupo.
