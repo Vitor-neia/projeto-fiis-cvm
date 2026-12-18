@@ -1,12 +1,12 @@
 # Fundos Imobiliários: DY alto significa bom investimento?
 
-Análise dos fundos imobiliários (FIIs) negociados na bolsa brasileira, com dados abertos da CVM tratados em **PostgreSQL** e apresentados num dashboard em **Power BI**.
+Análise dos 380 fundos imobiliários (FIIs) negociados na bolsa brasileira e abertos ao público geral, com dados abertos da CVM tratados em **PostgreSQL** e apresentados num dashboard em **Power BI**.
 
 ![Aba Alertas do dashboard](img/03_alertas.png)
 
 ## Principais conclusões
 
-- **Dividendo alto não garante bom retorno.** 29 fundos pagaram em média 0,90% ao mês, mas tiveram queda de mais de 5% no valor da cota. O retorno total mediano deles foi de **-0,9%** no período, contra **+9,8%** dos 33 pagadores consistentes, que pagaram dividendos parecidos (0,97% ao mês).
+- **Dividendo alto não garante bom retorno.** 29 fundos tiveram DY mediano de 0,90% ao mês, mas tiveram queda de mais de 5% no valor da cota. O retorno total mediano deles foi de **-0,9%** no período, contra **+9,8%** dos 33 pagadores consistentes, com DY mediano parecido (0,97% ao mês).
 - **Os fundos de papel pagam mais e concentram tanto os destaques quanto os alertas.** Os segmentos "Outros" e "Multicategoria" (onde estão a maioria dos fundos de recebíveis e de fundos) têm os maiores DYs medianos (0,85% e 0,64% ao mês) e as maiores fatias de fundos em alerta. Shoppings e Escritórios são mais "regulares": 92,9% e 85,7% dos fundos não se destacam nem para o bem nem para o mal.
 - **Vários dos fundos em alerta são fundos de fundos (FoF).** Eles registram as cotas que possuem a preço de mercado, então a cota cai quando o mercado de FIIs cai, mesmo sem problema na gestão.
 - **O interesse do investidor pessoa física segue crescendo.** Só o FII Maxi Renda ganhou 181 mil cotistas entre janeiro e setembro de 2026 (+13%).
@@ -73,7 +73,7 @@ Portal de Dados Abertos da CVM          PostgreSQL                              
 ## Limitações
 
 - **O DY da CVM é calculado sobre o valor patrimonial da cota, não sobre o preço de mercado.** Quem compra a cota na bolsa acima do valor patrimonial recebe um DY menor do que o mostrado.
-- **Parte dos fundos não preenche o DY no informe da CVM.** 85 dos 377 fundos (23%) informam DY = 0 em todos os meses, mesmo pagando rendimentos (ex.: vários fundos de CRI). Isso puxa para baixo as medianas por segmento, principalmente em Residencial e Multicategoria. A análise de alertas e destaques não é afetada, porque esses fundos não entram em nenhum dos dois grupos.
+- **Parte dos fundos não preenche o DY no informe da CVM.** 98 dos 380 fundos (26%) informam DY = 0 em todos os meses, mesmo pagando rendimentos (ex.: vários fundos de CRI). Isso puxa para baixo as medianas por segmento, principalmente em Residencial e Multicategoria. A análise de alertas e destaques não é afetada, porque esses fundos não entram em nenhum dos dois grupos.
 - **O retorno total é aproximado** (dividendos somados + variação da cota patrimonial), sem reinvestimento nem preço de mercado.
 - **Só 9 meses de dados** (jan–set/2026): as conclusões valem para esse período.
 - **Os critérios de perfil são escolhas do autor.** Outros cortes mudariam a quantidade de fundos em cada grupo.
